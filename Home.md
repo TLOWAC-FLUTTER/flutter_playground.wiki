@@ -1,0 +1,4 @@
+### Android Emulator Custom Skin ( 삼성 스마트폰 ) 
+Flutter & Dart 를 사용하여 개발하는 과정에서 Samsung 에서 출시한 기종을 기반으로 테스트를 진행하고 싶다면 별도의 Emulator 스킨을 다운로드 받아야 한다. 
+
+[Samsung Android Emulator Skin](https://developer.samsung.com/galaxy-emulator-skin/guide.html)
