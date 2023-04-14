@@ -3,6 +3,15 @@
 ### State Management
 [Flutter 인기 아키텍처 라이브러리 3종 비교 분석 - GetX vs BLoC vs Provider](https://engineering.linecorp.com/ko/blog/flutter-architecture-getx-bloc-provider?fbclid=IwAR3GF1_Fg3WMg2eRwwe9g1xqCCL_TnNRbgeVQ4vSYlKpMllp1JVFjuH5-f4)
 
+### 플랫폼 ( ios/aos ) 별 실행 흐름
+> 이미지 출처 : https://engineering.linecorp.com/ko/blog/demaecan-2nd-recode-kmm-to-flutter
+
+![image](https://user-images.githubusercontent.com/58043975/232082990-df02a08f-c2fc-4992-ad02-bbbd908627e7.png)
+
+![image](https://user-images.githubusercontent.com/58043975/232083118-55130c35-b7f7-4309-8370-4ded806bea19.png)
+
+
+
 
 
 ## Tools
