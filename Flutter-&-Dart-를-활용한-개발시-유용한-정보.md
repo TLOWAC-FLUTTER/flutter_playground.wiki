@@ -6,8 +6,10 @@
 ### 플랫폼 ( ios/aos ) 별 실행 흐름
 > 이미지 출처 : https://engineering.linecorp.com/ko/blog/demaecan-2nd-recode-kmm-to-flutter
 
+- 안드로이드
 ![image](https://user-images.githubusercontent.com/58043975/232082990-df02a08f-c2fc-4992-ad02-bbbd908627e7.png)
 
+- IOS
 ![image](https://user-images.githubusercontent.com/58043975/232083118-55130c35-b7f7-4309-8370-4ded806bea19.png)
 
 
