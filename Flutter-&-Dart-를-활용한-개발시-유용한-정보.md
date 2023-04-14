@@ -1,3 +1,11 @@
+## Fudemental
+
+### State Management
+[Flutter 인기 아키텍처 라이브러리 3종 비교 분석 - GetX vs BLoC vs Provider](https://engineering.linecorp.com/ko/blog/flutter-architecture-getx-bloc-provider?fbclid=IwAR3GF1_Fg3WMg2eRwwe9g1xqCCL_TnNRbgeVQ4vSYlKpMllp1JVFjuH5-f4)
+
+
+
+## Tools
 ### Android Emulator Custom Skin ( 삼성 스마트폰 ) 
 Flutter & Dart 를 사용하여 개발하는 과정에서 Samsung 에서 출시한 기종을 기반으로 테스트를 진행하고 싶다면 별도의 Emulator 스킨을 다운로드 받아야 한다. 
 
